@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Comic Shadow -->
+  <rect x="40" y="40" width="440" height="440" rx="72" fill="#000000" />
+  
+  <!-- Main Badge Yellow Body with Black Border -->
+  <rect x="24" y="24" width="440" height="440" rx="72" fill="#ffd026" stroke="#000000" stroke-width="24" />
+  
+  <!-- Inner Comic Accent Line -->
+  <rect x="52" y="52" width="384" height="384" rx="48" fill="none" stroke="#000000" stroke-width="10" stroke-dasharray="24 16" opacity="0.4" />
+
+  <!-- Bold Comic Text SLOP -->
+  <text x="244" y="318" 
+        text-anchor="middle" 
+        fill="#000000" 
+        font-family="Impact, 'Bangers', 'Arial Black', sans-serif" 
+        font-size="160" 
+        font-weight="900" 
+        letter-spacing="6">SLOP</text>
+</svg>
