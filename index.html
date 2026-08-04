@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human Slop - Original Satirical Comic Strips</title>
+  <meta name="description" content="Satirical comic strips observing digital rot, corporate jargon, hyper-stimulation, and modern human absurdities.">
+  
+  <!-- OpenGraph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Human Slop - Comic Strips">
+  <meta property="og:description" content="Satirical comic strips observing digital rot, corporate jargon, and modern absurdities.">
+  <meta property="og:image" content="./comic-strips/attention_void.png">
+
+  <!-- Fonts & CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="site-logo" title="Human Slop Home">
+        <div class="logo-badge">SLOP</div>
+        <div class="logo-text">
+          <span class="logo-title">HUMAN SLOP</span>
+          <span class="logo-subtitle">COMIC STRIPS & PARODIES</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-icon" title="Toggle Light/Dark Mode" aria-label="Toggle theme">
+          <span>☀️</span> <span>Light Mode</span>
+        </button>
+        <a href="#" class="btn-icon btn-random-strip" title="Read a random comic strip">
+          <span>🎲</span> <span>Random</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <h1 class="hero-title">HUMAN SLOP</h1>
+      <p class="hero-description">
+        Illustrated dispatches on sensory overload, office buzzwords, brainrot, and the hilarious tragicomedy of modern human life.
+      </p>
+      <div class="hero-tags">
+        <span class="tag-pill">🎨 MAD Classic Vibe</span>
+        <span class="tag-pill">💼 Corporate Jargon</span>
+        <span class="tag-pill">📱 Screen Addiction</span>
+        <span class="tag-pill">🔥 100% Organic Slop</span>
+      </div>
+    </section>
+
+    <!-- Search & List Section -->
+    <section class="comics-section">
+      <div class="section-header">
+        <h2 class="section-title"><span>📰</span> Latest Comic Strips</h2>
+        
+        <div class="search-box">
+          <input 
+            type="text" 
+            id="comic-search" 
+            placeholder="Search strips or keywords..." 
+            aria-label="Search comics"
+            style="background: var(--bg-tertiary); color: var(--text-primary); border: 2px solid #000; box-shadow: var(--comic-shadow-sm); padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.95rem; outline: none; width: 240px;"
+          >
+        </div>
+      </div>
+
+      <!-- Comic Cards Grid -->
+      <div class="comic-grid" id="comic-grid">
+
+        <!-- Comic #2: The Synergy Loop -->
+        <a href="./strips/the-synergy-loop.html" class="comic-card" data-title="the synergy loop" data-summary="corporate buzzword ping-pong between two workers in adjacent cubicles who spend three hours feeling productive by typing empty words." data-tags="corporate office life buzzwords synergy void">
+          <div class="comic-card-img-wrapper">
+            <span class="comic-badge">STRIP #2</span>
+            <img src="./comic-strips/the-synergy-loop.png" alt="The Synergy Loop Comic Strip" class="comic-card-img" loading="lazy">
+          </div>
+          <div class="comic-card-content">
+            <div class="comic-card-meta">Issue #2 &bull; August 4, 2026</div>
+            <h3 class="comic-card-title">THE SYNERGY LOOP</h3>
+            <p class="comic-card-excerpt">
+              Dave and Karen sit in adjacent cubicles trading corporate jargon via email: "I am circling back... aligning with your circle back... synergizing the touch base." Three hours pass in absolute silence.
+            </p>
+            <div class="comic-card-action">
+              <span>Read Strip & Commentary</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Comic #1: The Attention Void -->
+        <a href="./strips/attention-void.html" class="comic-card" data-title="the attention void" data-summary="multi-screen sensory overload where a baking show, a true-crime podcast, and a match-3 game collapse into pure background noise." data-tags="brainrot multitasking technology mad classic parody">
+          <div class="comic-card-img-wrapper">
+            <span class="comic-badge">STRIP #1</span>
+            <img src="./comic-strips/attention_void.png" alt="The Attention Void Comic Strip" class="comic-card-img" loading="lazy">
+          </div>
+          <div class="comic-card-content">
+            <div class="comic-card-meta">Issue #1 &bull; August 1, 2026</div>
+            <h3 class="comic-card-title">THE ATTENTION VOID</h3>
+            <p class="comic-card-excerpt">
+              A man watches TV baking shows, listens to true-crime audiobooks on headphones, and mashes match-3 games on his phone all at once. Senses saturated, yet brain completely blank.
+            </p>
+            <div class="comic-card-action">
+              <span>Read Strip & Commentary</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-logo">HUMAN SLOP</div>
+      <p>Created with ink, pixels, and satirical observations. Hosted on GitHub Pages.</p>
+      <ul class="footer-links">
+        <li><a href="./index.html">All Strips</a></li>
+        <li><a href="#" class="btn-random-strip">Random Strip</a></li>
+        <li><a href="./strips/attention-void.html">Issue #1</a></li>
+        <li><a href="./strips/the-synergy-loop.html">Issue #2</a></li>
+      </ul>
+      <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.7;">&copy; 2026 Human Slop Comics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
