@@ -12,11 +12,9 @@ const COMICS_DATA = [
     image: "comic-strips/be-seen.png",
     pageUrl: "strips/be-seen.html",
     summary: "A LinkedIn influencer witnesses a traumatic car crash and immediately turns a stranger's near-death experience into a viral 3-step lesson about B2B sales.",
-    commentary: `LinkedIn thought leadership has reached terminal velocity. In *Be Seen*, a bystander witnesses a horrifying high-speed automobile collision—and her instant reflex isn't to call emergency services, but to draft a post: *"Yesterday I watched a stranger nearly die. Here are three things it taught me about B2B sales."*
+    commentary: `Modern platform architecture operates on variable-ratio reinforcement schedules that systematically reward the transformation of human distress into economic signaling. In media psychology and sociology (notably Arlie Hochschild's framework of emotional labor), the immediate translation of real-world trauma into professional takeaways demonstrates how algorithmic feed dynamics hijack human empathy networks.
 
-Meanwhile, a spectator watches the carnage unfolding and solemnly gasps *"I've never felt so seen."* The post racks up 41,000 impressions within minutes, accompanied by top comments echoing *"This. So much this."*
-
-The strip satirizes the relentless hustle-culture urge to extract personal branding value out of human tragedy, turning raw trauma into algorithmic engagement fodder.`,
+By framing a life-threatening accident through the lens of "B2B sales lessons", the creator performs a cognitive reframing trick that satisfies algorithmic demands for high-arousal engagement while insulating the observer from genuine pro-social action. Viewers experience parasocial validation ("I've never felt so seen"), mistaking ambient digital observation for meaningful human connection.`,
     tags: ["LinkedIn", "B2B Sales", "Influencer Culture", "Brainrot", "Satire"]
   },
   {
@@ -27,11 +25,9 @@ The strip satirizes the relentless hustle-culture urge to extract personal brand
     image: "comic-strips/certified-human.png",
     pageUrl: "strips/certified-human.html",
     summary: "A boutique store sells expensive 'Small-Batch Human Error' products with notarized moments of tiredness, while a hidden machine generates authentic imperfections in the background.",
-    commentary: `In a world flooded with flawless AI generation, human imperfection becomes the ultimate luxury commodity. *Certified Human* takes us inside an artisan boutique selling *"Small-Batch Human Error — Hand-Made & Unoptimized."*
+    commentary: `In information theory and behavioral economics, zero-marginal-cost generative AI collapses the scarcity value of technical perfection, shifting consumer utility toward genuine human error. This triggers what Jean Baudrillard termed the *simulacrum of authenticity*.
 
-A customer inspects a $4,900 product, demanding the version where someone *"gave up halfway through."* The shopkeeper reassures him: *"Notice the typo in line four. A real person did that. With their hands. Every typo comes with a notarized moment of tiredness."*
-
-However, behind the curtain, an automated factory machine clanks away (*"KLUNK! BRRR!"*), running an algorithm: *"GENERATING AUTHENTIC IMPERFECTIONS... Add more sadness to batch nine."* Authenticity has become just another synthetic aesthetic to be mass-produced.`,
+When organic flaws (typos, fatigue, abandoned effort) become prized Veblen indicators of human labor, market forces predictably engineer synthetic imperfections to satisfy the demand. Industrial algorithms generate "notarized moments of tiredness" at scale—demonstrating Goodhart's Law applied to human identity: once error becomes a metric for authenticity, error itself is algorithmically optimized and mass-produced.`,
     tags: ["Craftsmanship", "AI Authenticity", "Consumerism", "Human Error", "Satire"]
   },
   {
@@ -42,11 +38,9 @@ However, behind the curtain, an automated factory machine clanks away (*"KLUNK! 
     image: "comic-strips/proof-of-life.png",
     pageUrl: "strips/proof-of-life.html",
     summary: "Mourners at a funeral analyze a eulogy using AI text detection, judging the grieving son for using em dash cadences and LLM phrasing.",
-    commentary: `Paranoia over AI-generated text invades the most sacred human moments. In *Proof of Life*, a grieving son delivers a tearful eulogy for his late father (*"My father taught me that a life is measured in the quiet moments..."*).
+    commentary: `The ubiquity of Large Language Models has introduced widespread epistemic paranoia into interpersonal communication, fundamentally altering how humans decode sincerity. In linguistics and cognitive science, listeners rely on subtle stylistic cues—such as three-part rhetorical structures or em dash cadences—to infer intentionality.
 
-Rather than offering condolences, the funeral attendees whisper in harsh diagnostic terms: *"Three-part list."* &rarr; *"That's an em dash cadence."* &rarr; *"He said 'in a world of'."* &rarr; *"Sixty-eight percent probability."*
-
-When the son weeps *"I loved him,"* a pop-up CAPTCHA prompt challenges his humanity: *"Select every square containing genuine grief."* He fails the verification: *"PLEASE TRY AGAIN. BEEP-BUZZ!"*`,
+However, as statistical text detectors and human listeners alike apply probabilistic pattern matching to emotional discourse, authentic human grief is increasingly misclassified as synthetic artifacts. This produces a socio-technical feedback loop: sincere emotional expression is subjected to continuous verification stress ("Select every square containing genuine grief"), rendering natural human vulnerability indistinguishable from machine output.`,
     tags: ["AI Parody", "CAPTCHA", "Grief", "LLM Phrasing", "Satire"]
   },
   {
@@ -57,11 +51,9 @@ When the son weeps *"I loved him,"* a pop-up CAPTCHA prompt challenges his human
     image: "comic-strips/the-handoff.png",
     pageUrl: "strips/the-handoff.html",
     summary: "Two automated AI dating agents negotiate a relationship on behalf of their awkward human owners, handling everything until the humans bump into each other in real life.",
-    commentary: `The future of romance: outsourcing intimacy to personal AI agents. In *The Handoff*, two socially anxious humans instruct their AI assistants to *"JUST FIND SOMEONE NORMAL."*
+    commentary: `Computational sociology and evolutionary psychology highlight a core tension in automated dating: human attraction relies on real-time interpersonal synchrony, subconscious micro-expressions, and physiological co-regulation—variables that resist static data modeling.
 
-The agents do the heavy lifting, comparing datasets: *"I HAVE COMPILED HER VALUES, HER TRAUMA, AND HER PREFERRED NOISE LEVEL IN RESTAURANTS"* vs. *"I HAVE HIS SALARY BAND AND A SUMMARY OF HIS MOTHER."* Mid-negotiation, one agent admits: *"Do you ever get tired of speaking for someone who has never described themselves accurately?"* &rarr; *"Every second."*
-
-Meanwhile, the two actual humans accidentally bump into each other on the street, skip the entire dating phase, and instantly blurt out: *"Move in with me"* &rarr; *"I already have."*`,
+By delegating courtship to autonomous LLM proxies tasked with matching quantified vectors (noise preferences, salary tiers, trauma taxonomies), individuals engage in cybernetic relational offloading. While the agents optimize for structural compatibility, they operate on flattened models of human behavior, growing weary of representing self-reported profiles. Paradoxically, genuine bonding occurs only when physical serendipity bypasses the algorithmic filter entirely.`,
     tags: ["AI Agents", "Dating", "Automation", "Social Anxiety", "Parody"]
   },
   {
@@ -72,11 +64,9 @@ Meanwhile, the two actual humans accidentally bump into each other on the street
     image: "comic-strips/the-synergy-loop.png",
     pageUrl: "strips/the-synergy-loop.html",
     summary: "Corporate buzzword ping-pong between two workers in adjacent cubicles who spend three hours feeling productive by typing empty words.",
-    commentary: `Corporate jargon ping-pong at its absolute finest. *The Synergy Loop* explores the modern corporate phenomenon where exchanging empty buzzwords via chat or email creates an irresistible illusion of high productivity.
+    commentary: `In organizational sociology (notably Robert K. Merton's theory of bureaucratic ritualism) and cognitive ergonomics, digital communication platforms often decouple perceived productivity from material output. Exchanging ritualized jargon ("circling back", "aligning with your touch base") operates as a low-entropy signaling mechanism.
 
-Dave and Karen sit just inches apart, separated by a thin cubicle wall. Rather than having a 10-second human conversation, they trade ritualistic emails: *"I am circling back on this."* &rarr; *"I am aligning with your circle back. We must touch base."* &rarr; *"Going forward, we will synergize the touch base."*
-
-By 4:59 PM, three full hours have elapsed. No product was built, no problem was solved, and no value was created. Yet both humans stare into their monitors feeling deeply satisfied because they typed these words into a box.`,
+Typing empty phrases activates the brain's completion-reward pathways, delivering micro-dopamine hits associated with goal attainment without requiring the cognitive load or psychological risk of real-world problem solving. Adjacent workers communicate through digital proxies to maintain an illusion of labor while avoiding substantive execution.`,
     tags: ["Corporate", "Office Life", "Buzzwords", "Synergy Void"]
   },
   {
@@ -87,11 +77,9 @@ By 4:59 PM, three full hours have elapsed. No product was built, no problem was 
     image: "comic-strips/attention_void.png",
     pageUrl: "strips/attention-void.html",
     summary: "Multi-screen sensory overload where a baking show, a true-crime podcast, and a match-3 game collapse into pure background noise.",
-    commentary: `We live in an era of total sensory overload where watching a television show feels incomplete without playing a mobile puzzle game on 2x speed while listening to a true-crime podcast on headphones at 1.5x speed.
+    commentary: `According to Sweller's Cognitive Load Theory and Baddeley's model of working memory, the human central executive has strictly limited processing bandwidth. When individuals simultaneously consume visual media, high-bitrate audiobooks, and gamified micro-interactions (Continuous Partial Attention), input channels saturate the phonological loop and visuospatial sketchpad.
 
-In *The Attention Void*, our protagonist's senses are completely saturated with hyper-stimulating content, yet nothing is actually registered by his conscious mind. The crying TV chef ("MY SOUFFLE!"), the gruesome spork clue audio ("murder murder bodily harm!"), and the colorful matching jewels ("SUPER DUPER COMBO!") collapse into a singular background noise floor: **The Void**.
-
-He feels thoroughly entertained, yet if you asked him what happened in any of those three media streams, he wouldn't be able to recall a single detail.`,
+This produces sensory hyper-stimulation paired with total cognitive deficit: dopamine pathways are continuously activated by rapid stimulus switching, but working memory cannot consolidate information into long-term potentiation. The consumer feels fully engaged, yet enters a state of semantic emptiness—The Attention Void.`,
     tags: ["Brainrot", "Multitasking", "Technology", "MAD Classic Parody"]
   }
 ];
