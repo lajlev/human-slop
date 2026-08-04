@@ -1,1 +1,4 @@
-.tokensave
+.DS_Store
+.claude/
+.tokensave/
+*.tmp
