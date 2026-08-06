@@ -65,3 +65,10 @@ Your site will be published at `https://YOUR_USERNAME.github.io/human-slop/`!
    - Previous / Next navigation links
    - Commentary text
 4. Add a card link to `index.html`.
+5. **Run the consistency check before committing:**
+   ```bash
+   node scripts/validate-strips.mjs
+   ```
+   `js/data.js` is the single source of truth. The check fails if any strip page badge,
+   `<title>`, `h1`, canonical/OG URL, footer issue link, prev/next link, or index card
+   disagrees with it — which is what catches a strip being numbered wrong.

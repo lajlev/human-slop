@@ -392,5 +392,15 @@ Hand assembly in any layout tool is more reliable and takes five minutes.
       tags, image path, commentary, footer issue list
 - [ ] Previous strip's "Next Strip" button un-disabled and pointed at the new page
 - [ ] Card added to `index.html`
+- [ ] **`node scripts/validate-strips.mjs` passes** — catches any strip numbered wrong, any
+      broken prev/next link, and any card or footer entry out of sync with `js/data.js`
 
 Steps from "Image exported" onward are the existing pipeline documented in `README.md`.
+
+### Numbering rule
+
+`js/data.js` is the **single source of truth** for strip numbers, titles, and order. The
+number appears in seven places per strip — page badge, page `<title>`, index card badge,
+index card meta, both footers, and the prev/next chain — and hand-editing HTML is exactly
+how those drift apart. Never renumber by editing a page directly: change `data.js` first,
+propagate outward, then run the validator.
