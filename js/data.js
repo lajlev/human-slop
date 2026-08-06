@@ -5,6 +5,19 @@
 
 const COMICS_DATA = [
   {
+    id: "present",
+    number: 8,
+    title: "Present",
+    date: "2026-08-06",
+    image: "comic-strips/present.png",
+    pageUrl: "strips/present.html",
+    summary: "Two parents read books about raising present children while ignoring the two present children in front of them, until the kids finally reach for their phones and the books are proven right.",
+    commentary: `Parenting advice literature occupies a peculiar position in the sociology of expertise: it converts a relational practice into a body of study, and study is a legible, measurable, purchasable activity in a way that attention is not. The parent reading about presence can demonstrate effort—pages turned, chapters completed, shelves filled—while the parent simply sitting with a child produces no such artifact.
+
+The result is a substitution error with a self-sealing structure. Time spent acquiring the theory is drawn from the same finite budget as the practice it describes, so diligence actively manufactures the deficit it was purchased to correct. When the neglected children eventually withdraw into screens, the withdrawal is read not as a consequence but as a confirmation—the predicted pathology, arriving on schedule, validating the very texts that produced it. Erving Goffman's distinction between expressions given and expressions given off applies precisely: the raised book communicates devoted parenting to every observer except the child seated opposite it.`,
+    tags: ["Parenting", "Screen Time", "Self-Help", "Family", "Satire"]
+  },
+  {
     id: "undivided",
     number: 7,
     title: "Undivided",

@@ -25,6 +25,7 @@ everything downstream. That's the whole engine:
 | Certified Human | Human error really is scarce now | Scarcity surviving industrial manufacture |
 | Be Seen | Trauma really does drive engagement | Being a person |
 | Undivided | Undivided attention really is scarce | Ever having made eye contact |
+| Present | Kids really do mirror the adults around them | Which adults, doing what, right now |
 
 **Write the thesis as one sentence before you write a single panel.** If you can't, there's
 no strip yet. Put that sentence at the top of the manuscript under **The Point**.
@@ -45,7 +46,7 @@ the only layout that survives being viewed on a phone.
 |---|---|---|
 | **1** | top-left | **State the thesis out loud.** A character says the insane premise as if it's obviously reasonable. |
 | **2** | top-right | **Prove they mean it.** Someone behaves normally and gets punished for it. |
-| **3** | bottom-left | **Widen the lens.** A contrast figure (older generation, bystander, outsider) shows the reader what normal used to be — and gets pitied for it. |
+| **3** | bottom-left | **Invert the pity.** A contrast figure — an older generation, a bystander, or the very people being complained about — is objectively fine, and gets diagnosed as broken anyway. The reader's alignment flips here. |
 | **4** | bottom-right | **The reveal.** Show the thing the characters cannot see. Land it with a caption box. |
 
 Title in the top-left of Panel 1, black display caps.
@@ -60,9 +61,16 @@ of four specific things, all named in the manuscript. Pick a color not yet used:
 | Blue | Be Seen |
 | Blue / orange duotone | The Handoff |
 | Coral | Undivided (#7) |
+| Highlighter yellow-green | Present (#8) |
 
 The spot color is a *semantic* device — it marks the thing the strip is about (screens,
 the machine, the platform). It is never decoration.
+
+**Advanced use — migration.** The color can move between objects across the strip to make
+an equation the dialogue never states. In *Present* it sits on the parents' book covers in
+panels 1–3, then appears on the kids' phone screens in Panel 4 in the identical shade. The
+books and the phones are the same thing, and the color says so without a single line of
+dialogue.
 
 ### Character position locking
 
@@ -160,37 +168,103 @@ Rules:
 
 ## 5. The script → prompt pipeline
 
-Image models cannot hold a 4-panel strip with correct dialogue in one shot reliably. Use
-this order:
+**One prompt, whole strip, text baked in.** This is the house default and it is proven —
+`comic-strips/undivided.png` was generated this way in a single pass at 2816×1536, all four
+panels, every balloon lettered correctly, dialogue verbatim from the manuscript.
 
 ```
 1. Manuscript          → this repo, reviewed and locked
-2. Character sheet     → one image, both leads, front + 3/4, locked design
-3. Panels 1–4          → generated individually, referencing the character sheet
-4. Assembly            → 2×2 grid, gutters, borders, title
-5. Lettering           → balloons and text placed manually
-6. Publish             → data.js + strips/ page + index card
+2. Whole-strip prompt  → written from the manuscript (template §6a)
+3. Generate            → one image, 2x2 grid, ~2816x1536, text included
+4. Regenerate or patch → only if a panel fails (see below)
+5. Publish             → data.js + strips/ page + index card
 ```
 
-### On baking text into the image
+**Why one prompt beats four:** the model holds the cast, the linework, the halftone density,
+and the spot-color discipline across all four panels in a single pass. Generating panels
+separately and compositing reliably produces four subtly different art styles and four
+different versions of your characters, and then you have to letter and assemble by hand.
 
-Two viable paths:
+### Sizing
 
-- **Path A — generate empty, letter afterwards.** Generate art with *no text at all*, then
-  place balloons and type in Figma/Affinity/Procreate. Slower, always correct, fully
-  editable, and lets you fix a line without regenerating art. **Recommended.**
-- **Path B — generate with text baked in.** Faster and matches how the existing strips
-  read, but expect several retries per panel, and typos are unfixable without a regen.
-  If you take this path, feed the model one balloon table row at a time and keep lines
-  short — long lines are where models garble.
+Match an existing strip so the grid density stays consistent:
 
-Never mix paths within one strip; the lettering won't match.
+| Aspect | Dimensions | Used by |
+|---|---|---|
+| Landscape 2×2 | 2816×1536 | Undivided, Proof of Life |
+| Landscape 2×2 | 2752×1536 | Certified Human, The Synergy Loop |
+| Portrait | 1792×2400 | Attention Void, The Handoff (6-panel, pre-standard) |
+
+Landscape 2×2 at ~2816×1536 is the current house standard.
+
+### When the single pass fails
+
+In rough order of what to try:
+
+1. **Regenerate.** Cheapest fix. Text errors and character drift are often just a bad roll.
+2. **Shorten the offending lines** in the prompt and regenerate. Garbling scales with
+   balloon word count — anything over ~14 words is asking for it.
+3. **Regenerate one panel alone** using the §6b panel template, then composite it into the
+   grid manually. Pass the full strip as a style reference so the linework matches.
+4. **Patch the lettering by hand** in Figma/Affinity — redraw the one broken balloon over
+   the generated art. Fastest fix for a single typo in otherwise good art.
+
+Do not switch the whole strip to hand-lettering because one balloon broke. Mixed lettering
+inside a single strip is more visible than a slightly imperfect balloon.
 
 ---
 
 ## 6. Prompt templates
 
-### 6a. Character sheet prompt (generate once, reuse for all panels)
+### 6a. Whole-strip prompt — THE DEFAULT
+
+Fill this in from the manuscript and run it as one prompt. Structure matters: global style
+first, then the set, then the full cast with locked left-to-right order, then each panel in
+reading order with its balloons written out verbatim.
+
+```
+A four-panel satirical comic strip in classic MAD Magazine style, arranged in a 2x2 grid
+with thick black panel borders and clean white gutters. Heavy black ink linework, grayscale
+halftone shading throughout, with ONE single spot color: {COLOR NAME} ({HEX}). The {COLOR}
+appears ONLY on {permitted use 1} and {permitted use 2} — everything else in the entire
+image is grayscale. Exaggerated cartoon caricature faces with oversized expressive eyes,
+long noses, and heavy brows. The title "{TITLE}" in heavy black display caps in the top-left
+corner of the first panel. Hand-lettered comic speech balloons with black outlines and
+white fill.
+
+SETTING (all four panels): {the set, including any recurring prop that must stay in shot}
+
+THE CHARACTERS, positioned left to right in this exact order in every panel:
+- {NAME}, {position}: {age, hair, wardrobe, face, default expression}
+- {NAME}, {position}: {age, hair, wardrobe, face, default expression}
+
+PANEL 1 (top-left), {shot type}: {scene description, including posture of every character}
+Speech balloons: {NAME}, {placement}, tail to {target} — "{line}" {NAME}, {placement}, tail
+to {target} — "{line}" {Sound effect instruction, if any.}
+
+PANEL 2 (top-right), {shot type}: {as above}
+
+PANEL 3 (bottom-left), {shot type}: {as above}
+
+PANEL 4 (bottom-right), {shot type}: {as above, plus:} At the bottom of this panel, a solid
+black caption bar running the full width with white italic capital text: "{CAPTION}"
+```
+
+Rules that make the difference between a clean strip and a mess:
+
+- **Restate every character's left/right position inside every panel description.** The
+  model will otherwise shuffle them by Panel 3.
+- **Write balloon text in double quotes, inline, in reading order.** Never as a bulleted
+  list — models drop list items.
+- **Name the permitted spot-color uses twice** — once in the style block, once as
+  "everything else grayscale". Color discipline is the first thing to slip.
+- **Describe posture explicitly when the posture is the joke** (Undivided's phone grip,
+  Present's raised-book silhouette). Models default to generic poses.
+- **Keep the caption bar in Panel 4's paragraph**, not as a trailing global instruction.
+
+A complete worked example is in `08-present.md` under "Whole-strip image prompt".
+
+### 6b. Character sheet prompt (only when a strip has a recurring cast)
 
 ```
 Model-sheet illustration, MAD Magazine caricature style, heavy black ink linework,
@@ -206,7 +280,7 @@ heavy brows. Clean model-sheet layout, consistent line weight, no color except
 grayscale halftone.
 ```
 
-### 6b. Panel prompt (run once per panel)
+### 6c. Panel prompt (for reworking a single failed panel)
 
 ```
 Single comic book panel, MAD Magazine satirical caricature style.
@@ -232,9 +306,9 @@ SOUND EFFECTS: "{SFX}" in heavy black display caps with white outline, {placemen
 Exaggerated cartoon caricature faces, oversized eyes, long noses. Aspect ratio 4:3.
 ```
 
-Drop the SPEECH BALLOONS and SOUND EFFECTS blocks entirely if you're on Path A.
+Drop the SPEECH BALLOONS and SOUND EFFECTS blocks if you intend to letter this panel by hand.
 
-### 6c. Worked example — *Undivided*, Panel 3
+### 6d. Worked example — *Undivided*, Panel 3
 
 ```
 Single comic book panel, MAD Magazine satirical caricature style.
@@ -272,7 +346,7 @@ joined hands.
 Exaggerated cartoon caricature faces, oversized eyes, long noses. Aspect ratio 4:3.
 ```
 
-### 6d. Assembly prompt (if compositing with a model rather than by hand)
+### 6e. Assembly prompt (only when compositing a patched panel back in)
 
 ```
 Assemble four comic panels into a 2x2 comic strip page. Uniform white gutters,
@@ -292,7 +366,7 @@ Hand assembly in any layout tool is more reliable and takes five minutes.
 | Characters redesign themselves between panels | No character sheet | Generate 6a first, pass it as a reference image to every panel |
 | Characters swap sides | Position not restated per panel | Repeat "on the LEFT" / "on the RIGHT" in every single panel prompt |
 | Spot color leaks everywhere | Permitted uses not enumerated | List exactly what the color may touch, then add "Everything else grayscale" |
-| Garbled text in balloons | Long lines, too many balloons | Switch to Path A, or shorten lines under ~10 words and cap at 3 balloons |
+| Garbled text in balloons | Long lines, too many balloons | Shorten lines under ~14 words, cap at 3-4 balloons, regenerate |
 | Phone held to the ear | Posture underspecified | Spell out: chin height, screen angled up, chin tipped down, talking into bottom edge, never at the ear |
 | Reads as "phones bad, kids these days" | Thesis is generic | Sharpen **The Point**; add the "what this strip is NOT about" line and cut anything serving the lazier reading |
 | Contrast figure looks sad | Model defaults lonely elderly people | State explicitly: "visibly happy", "laughing", "warm loose linework" |
