@@ -56,6 +56,7 @@ Your site will be published at `https://YOUR_USERNAME.github.io/human-slop/`!
 
 ## ➕ How to Add New Comic Strips
 
+0. Write the manuscript first. See [`manuscripts/PROMPT-GUIDE.md`](manuscripts/PROMPT-GUIDE.md) for the house style canon, the 4-panel format rules, and the script → image-prompt pipeline. Manuscripts live in `manuscripts/` as `NN-slug.md`.
 1. Place your new comic strip image inside the `comic-strips/` folder (e.g. `comic-strips/my-new-strip.png`).
 2. Add an entry to `js/data.js` for the new comic strip.
 3. Duplicate one of the strip HTML files inside `strips/` (e.g., `strips/attention-void.html` -> `strips/my-new-strip.html`) and update:
