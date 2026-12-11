@@ -26,6 +26,9 @@ everything downstream. That's the whole engine:
 | Be Seen | Trauma really does drive engagement | Being a person |
 | Undivided | Undivided attention really is scarce | Ever having made eye contact |
 | Present | Kids really do mirror the adults around them | Which adults, doing what, right now |
+| Mandatory Cozy | Christmas warmth really is worth making time for | Warmth being something you can schedule |
+| The Giver | Hosting Christmas really is a sacrifice | Sacrifice still counting once it's a contest |
+| I Love It | Gratitude really does protect feelings | What the giver does with a convincing lie |
 
 **Write the thesis as one sentence before you write a single panel.** If you can't, there's
 no strip yet. Put that sentence at the top of the manuscript under **The Point**.
@@ -62,6 +65,9 @@ of four specific things, all named in the manuscript. Pick a color not yet used:
 | Blue / orange duotone | The Handoff |
 | Coral | Undivided (#7) |
 | Highlighter yellow-green | Present (#8) |
+| Amber | Mandatory Cozy (#9) |
+| Tomato red | The Giver (#10) |
+| Mustard yellow | I Love It (#11) |
 
 The spot color is a *semantic* device — it marks the thing the strip is about (screens,
 the machine, the platform). It is never decoration.

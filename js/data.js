@@ -5,6 +5,45 @@
 
 const COMICS_DATA = [
   {
+    id: "i-love-it",
+    number: 11,
+    title: "I Love It",
+    date: "2026-12-11",
+    image: "comic-strips/i-love-it.png",
+    pageUrl: "strips/i-love-it.html",
+    summary: "A mother has faked loving her mother's knitted moose sweaters for twenty-six years and now owns twenty-six of them, while teaching her son the same grateful face. Grandpa just says he hates his, and has the happiest marriage in the room.",
+    commentary: `Paul Ekman called them display rules: the culturally learned norms governing which emotions may be shown, to whom, and when. They are taught early and explicitly, and gift-opening is one of their first formal lessons. A child learns that the face is not a report of what is felt but a performance owed to the giver, and that the feeling itself is irrelevant so long as the expression is correct. Hochschild's distinction between surface acting and deep acting applies: Mom is not trying to love the sweater, only to look as if she does.
+
+The difficulty is that a performed reaction is still information, and the giver acts on it. Each year of convincing delight is a data point telling Grandma that the moose sweater succeeds, so the polite lie functions as a reinforcement schedule that guarantees its own repetition. Meanwhile Grandpa demonstrates the alternative that Mom reads as tragedy: in a secure relationship negative feedback costs nothing, because the bond never depended on the gift being liked. The kindness Mom believes she is protecting is the very mechanism producing twenty-six years of sweaters, and she is now handing the mechanism down.`,
+    tags: ["Christmas", "Family", "Gifts", "Politeness", "Satire"]
+  },
+  {
+    id: "the-giver",
+    number: 10,
+    title: "The Giver",
+    date: "2026-12-11",
+    image: "comic-strips/the-giver.png",
+    pageUrl: "strips/the-giver.html",
+    summary: "Two women in matching aprons both need to be the most selfless person at Christmas dinner, so nobody else is allowed to help, nobody is allowed to enjoy the food, and the burnt slice becomes a fight.",
+    commentary: `Evolutionary psychologists describe competitive altruism: when generosity is visible, people compete to be seen as the most generous, because a reputation for sacrifice is a form of status. The family holiday is an ideal arena for it. Labour is concentrated into a single day, the audience is captive, and the currency of standing within the kinship group is precisely how much one has given up for everyone else.
+
+Once sacrifice functions as a signal, its economics invert. Help offered by others is no longer relief but dilution, since every dish someone else washes is a point the giver cannot claim. Enjoyment by the beneficiaries becomes suspect, because the whole system runs on visible suffering and anyone who simply receives without cost is revealed as freeloading on the scoreboard. The contest is zero-sum and, between two equally committed competitors, unwinnable, which is why it ends not with a gift but with a tug-of-war over the one portion nobody wants.`,
+    tags: ["Christmas", "Family", "Martyrdom", "Status", "Satire"]
+  },
+  {
+    id: "mandatory-cozy",
+    number: 9,
+    title: "Mandatory Cozy",
+    date: "2026-12-11",
+    image: "comic-strips/mandatory-cozy.png",
+    pageUrl: "strips/mandatory-cozy.html",
+    summary: "A loving dad schedules a spontaneous cozy Christmas moment for 7:00 sharp, then shuts down every real moment of joy that happens before it, while the only person actually having Christmas sleeps in the corner.",
+    commentary: `Arlie Hochschild's concept of feeling rules describes the culturally prescribed emotions that particular occasions demand, and few occasions carry stricter rules than Christmas. Warmth, togetherness and wonder are not simply hoped for but expected, and the family member who feels responsible for the household's emotional climate absorbs the obligation to deliver them. The clipboard is the logical endpoint of that responsibility: an affective state converted into a deliverable with a deadline.
+
+The flaw is structural rather than personal. Jon Elster called a whole class of mental states essentially by-products: spontaneity, sleep, naturalness and absorption, which recede in direct proportion to the effort spent aiming at them. A schedule for coziness must, by definition, police the unscheduled moments in which coziness actually occurs, so the plan suppresses exactly the outcome it was designed to secure. The only person in the room who achieves the target state is the one who has opted out of the programme entirely.`,
+    tags: ["Christmas", "Family", "Spontaneity", "Emotion Work", "Satire"]
+  },
+  {
     id: "present",
     number: 8,
     title: "Present",
